@@ -36,7 +36,7 @@ function NavBar() {
 
     const navLinks = [{title:"About us", route:"/about"},
         {title:"Services", route:"/services"},
-        {title:"Case studies", route:"/case-studies"},
+        {title:"Case Studies", route:"/case-studies"},
         {title:"Insights", route:"/insights"},
         {title:"Careers", route:"/careers"}]
 
